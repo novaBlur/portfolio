@@ -1502,3 +1502,57 @@ img.error {
     border-radius: 4px;
 }
 /* Fold? */
+/* Impact stats (hero) */
+.impact-stats {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem auto 0;
+    max-width: 960px;
+}
+.impact-stats li {
+    flex: 1 1 160px;
+    max-width: 190px;
+    padding: 1rem 0.75rem;
+    border-radius: 12px;
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+.impact-stats strong {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--light);
+    line-height: 1.2;
+}
+.impact-stats span {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 0.8rem;
+    color: var(--gray-light);
+    line-height: 1.35;
+}
+
+/* Experience bullet lists */
+.experience-item .exp-list {
+    margin: 0 0 1.25rem 1.1rem;
+    color: var(--gray-light);
+    line-height: 1.7;
+}
+.experience-item .exp-list li {
+    margin-bottom: 0.6rem;
+}
+.experience-item .exp-list li::marker {
+    color: var(--primary);
+}
+.experience-item .exp-list strong {
+    color: var(--light);
+}
+
+@media (max-width: 768px) {
+    .impact-stats li { flex-basis: 40%; max-width: none; }
+    .impact-stats strong { font-size: 1.25rem; }
+}

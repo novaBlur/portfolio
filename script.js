@@ -99,7 +99,7 @@ function initTypingEffect() {
     const typingElement = document.querySelector('.hero h1');
     if (!typingElement) return;
     
-    const words = ["Full-Stack Developer", "Systems & Automation", "Data Analyst"];
+    const words = ["Full-Stack Developer", "Mobile Developer", "Systems & Automation", "Data & Dashboards"];
     let wordIndex = 0;
     let charIndex = 0;
     let isDeleting = false;

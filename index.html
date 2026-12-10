@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jeremiah Archary - Full-Stack Developer, Systems & Automation Developer, and Data Analyst. BSc IT graduate with real-world experience building production systems.">
-    <meta name="keywords" content="Full-Stack Developer, Web Developer, Systems Developer, Automation, Data Analyst, Portfolio">
+    <meta name="description" content="Jeremiah Archary - Full-Stack & Mobile Developer. Django, React/TypeScript, native Android (Kotlin) and iOS (Swift). Builds production dashboards, offline-first apps and automation.">
+    <meta name="keywords" content="Full-Stack Developer, Mobile Developer, Kotlin, Django, React, TypeScript, Automation, Dashboards, Portfolio">
     <meta name="author" content="Jeremiah Archary">
     <meta name="theme-color" content="#6366f1">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Jeremiah Archary | Portfolio">
-    <meta property="og:description" content="Full-Stack Developer, Systems & Automation Developer, and Data Analyst">
+    <meta property="og:description" content="Full-Stack & Mobile Developer | Systems, Data & Automation">
     
     <!-- Preload Critical Resources -->
     <link rel="preload" href="./assets/portfoliopic.jpg" as="image">
@@ -91,8 +91,15 @@
             <div class="particle-dot dot-6"></div>
         </div>
         <div class="container">
-            <h1>Full-Stack Developer | Systems & Automation</h1>
-            <p>BSc IT graduate with real-world experience building and maintaining production systems. Focused on scalable web apps, automation, and performance.</p>
+            <h1>Full-Stack &amp; Mobile Developer | Systems, Data &amp; Automation</h1>
+            <p>BSc IT graduate and main contributor to a production field-service platform: Django APIs, React/TypeScript dashboards, and native Android &amp; iOS apps. I care about speed you can measure.</p>
+            <ul class="impact-stats" aria-label="Career highlights">
+                <li><strong>1,790+</strong><span>commits across 14 production repos</span></li>
+                <li><strong>26s &rarr; 0.5s</strong><span>report rebuild, per filter vs full report</span></li>
+                <li><strong>11</strong><span>operational dashboards built end to end</span></li>
+                <li><strong>~1,400</strong><span>automated tests written</span></li>
+                <li><strong>165</strong><span>field devices on my native Android app</span></li>
+            </ul>
             <div class="cta-buttons"> 
                 <a href="#experience" class="btn btn-primary"> 
                     <i class="fas fa-briefcase" aria-hidden="true"></i> View Experience </a> 
@@ -113,27 +120,37 @@
                 <div class="experience-item highlight reveal">
                     <h3 class="experience-title">Junior Developer – Barrows</h3>
                     <p class="experience-details">Sept 2026 – Present</p>
-                    <p>
-                        Promoted to a full-time Junior Developer role to continue driving system architecture, mobile development, and internal tooling enhancements following a highly successful learnership.
-                    </p>
+                    <p>Promoted to full-time after the learnership. I own the TradeX field-service platform's dashboards and native mobile apps.</p>
+                    <ul class="exp-list">
+                        <li><strong>Report performance:</strong> rebuilt a client Proof of Execution report. The legacy system took ~26s per filter step (4 steps, with large reports timing out at 10 minutes). The new one generates the full report in <strong>0.5s</strong>, with PDF/Excel export.</li>
+                        <li><strong>Native Android:</strong> shipped v3.0 &rarr; v3.2 over <strong>30 Play Store builds</strong> (Android 16). Offline-first Room DB, CameraX, ML Kit barcode scanning. Reached <strong>165 field devices</strong> at a <strong>0.03% crash rate</strong>, with 301 unit tests behind it.</li>
+                        <li><strong>Dashboards:</strong> delivered 7 more Django + React dashboards (asset ageing replacing a Tableau workbook, dispatch automation, team performance, pick slips, freight movements and more).</li>
+                        <li><strong>Quality:</strong> started a Playwright + Maestro end-to-end suite and built a New Relic MCP server for crash diagnostics.</li>
+                    </ul>
                     <ul class="project-tags">
-                        <li class="tag">System Architecture</li>
-                        <li class="tag">Mobile Development</li>
-                        <li class="tag">Internal Tooling</li>
+                        <li class="tag">Kotlin / Jetpack Compose</li>
+                        <li class="tag">Django REST</li>
+                        <li class="tag">React / TypeScript</li>
+                        <li class="tag">SQL Optimisation</li>
+                        <li class="tag">New Relic</li>
                     </ul>
                 </div>
                 <div class="experience-item reveal">
                     <h3 class="experience-title">Operations Developer (YES! Learnership) – Barrows</h3>
                     <p class="experience-details">Nov 2025 – Aug 2026</p>
-                    <p>
-                        Engineered a custom Model Context Protocol (MCP) for Jira that autonomously analyzes branch/code changes to generate non-technical summaries for Product Owners. Spearheaded the migration of TradeX application to Native Android and iOS. Deployed a 3-phase CRON job to optimize local storage by uploading legacy images to Google Drive. Built 5 TypeScript dashboards in-house to replace Tableau, eliminating subscription costs while maintaining full functionality. Maintained enterprise systems using Docker, n8n, and SonarQube.
-                    </p>
+                    <ul class="exp-list">
+                        <li><strong>Mobile migration:</strong> led the rewrite of the TradeX app from Ionic/Cordova to native Android (Kotlin, ~23k LOC) and native iOS (Swift), then shipped the first Play Store release.</li>
+                        <li><strong>Data migration:</strong> built a Dockerised Python cron service that moves legacy on-prem images to Google Drive. It has processed <strong>~3.5M image records</strong> in production.</li>
+                        <li><strong>Event costing engine:</strong> moved a Retool workflow in-house: overtime rules, accommodation, per-km vehicle costing and approvals.</li>
+                        <li><strong>Dashboards:</strong> built the first 4 in-house operations dashboards (OTIF and warehouse heat maps, asset tracking, warehouse activity).</li>
+                        <li><strong>DevOps &amp; AI tooling:</strong> moved 4 repos from Bitbucket to GitHub Actions with SonarCloud gates and Infisical secrets. Built a Jira MCP server that writes plain-language change summaries for Product Owners.</li>
+                    </ul>
                     <ul class="project-tags">
-                        <li class="tag">Docker</li>
-                        <li class="tag">n8n Automation</li>
+                        <li class="tag">Python / Django</li>
                         <li class="tag">Native Android/iOS</li>
-                        <li class="tag">TypeScript</li>
-                        <li class="tag">SonarQube</li>
+                        <li class="tag">Docker</li>
+                        <li class="tag">GitHub Actions</li>
+                        <li class="tag">SonarCloud</li>
                     </ul>
                 </div>
             </div>
@@ -163,30 +180,33 @@
                 <div class="about-content">
                     <h2>About Me</h2>
                     <p>
-                        I engineer and optimize scalable full-stack applications for production environments. My expertise lies in turning complex logic into seamless features, debugging critical system workflows, and accelerating app performance. 
-                        Lately, I've been heavily focused on workflow automation and system integrations—utilizing Docker, Retool , and custom AI-driven Jira protocols  to build maintainable, high-performance tooling for both users and internal teams.
+                        I build and optimise production software end to end: SQL and Django APIs, React dashboards, and offline-first native mobile apps used by field teams every day. I like turning slow, fragile workflows into fast, tested ones. My favourite example is a report that went from timing out to generating in half a second.
                         </p>
-                        
                         <p>
-                        I've worked with tools like Docker, automation workflows, and modern development practices to deliver scalable and maintainable solutions.
+                        Lately I've been building AI-assisted developer tooling (MCP servers for Jira and New Relic), end-to-end device testing, and CI pipelines with quality gates, so the team ships with confidence.
                         </p>
                     <h3 style="margin-top: 2rem;">Technical Skills</h3>
                     <div class="skills">
-                        <div class="skill" style="--i:1;">Java</div>
-                        <div class="skill" style="--i:2;">Python</div>
-                        <div class="skill" style="--i:3;">JavaScript</div>
-                        <div class="skill" style="--i:4;">HTML/CSS/SCSS</div>
-                        <div class="skill" style="--i:5;">SQL</div>
-                        <div class="skill" style="--i:6;">Native Android/iOS</div>
+                        <div class="skill" style="--i:1;">Python</div>
+                        <div class="skill" style="--i:2;">TypeScript/JavaScript</div>
+                        <div class="skill" style="--i:3;">Kotlin</div>
+                        <div class="skill" style="--i:4;">Swift</div>
+                        <div class="skill" style="--i:5;">SQL (T-SQL/PostgreSQL)</div>
+                        <div class="skill" style="--i:6;">Java</div>
+                        <div class="skill" style="--i:7;">HTML/CSS/SCSS</div>
                     </div>
                     <h3 style="margin-top: 2rem;">Tools & Platforms</h3>
                     <div class="skills">
-                        <div class="skill" style="--i:1;">Docker</div>
-                        <div class="skill" style="--i:2;">Git/GitHub</div>
-                        <div class="skill" style="--i:3;">n8n</div>
-                        <div class="skill" style="--i:4;">Retool</div>
-                        <div class="skill" style="--i:5;">TypeScript</div>
-                        <div class="skill" style="--i:6;">SonarQube</div>
+                        <div class="skill" style="--i:1;">Django REST</div>
+                        <div class="skill" style="--i:2;">React</div>
+                        <div class="skill" style="--i:3;">Jetpack Compose</div>
+                        <div class="skill" style="--i:4;">Docker</div>
+                        <div class="skill" style="--i:5;">GitHub Actions</div>
+                        <div class="skill" style="--i:6;">SonarCloud</div>
+                        <div class="skill" style="--i:7;">New Relic</div>
+                        <div class="skill" style="--i:8;">Infisical</div>
+                        <div class="skill" style="--i:9;">n8n</div>
+                        <div class="skill" style="--i:10;">Retool</div>
                     </div>
                 </div>
             </div>
@@ -203,24 +223,24 @@
                     <div class="service-icon">
                         <i class="fas fa-bug" aria-hidden="true"></i>
                     </div>
-                    <h3>System Debugging</h3>
-                    <p>Diagnosing and fixing production issues across frontend and backend systems.</p>
+                    <h3>Performance &amp; Debugging</h3>
+                    <p>Profiling slow queries and fixing production issues across API, web and mobile, then proving the gain with numbers.</p>
                 </div>
         
                 <div class="service-card reveal">
                     <div class="service-icon">
                         <i class="fas fa-robot" aria-hidden="true"></i>
                     </div>
-                    <h3>Automation</h3>
-                    <p>Building workflows using APIs and tools like n8n to streamline operations.</p>
+                    <h3>Automation &amp; DevOps</h3>
+                    <p>Cron services, CI/CD with quality gates, secret management and AI-assisted tooling that take manual work off the team.</p>
                 </div>
         
                 <div class="service-card reveal">
                     <div class="service-icon">
                         <i class="fas fa-code" aria-hidden="true"></i>
                     </div>
-                    <h3>Web Development</h3>
-                    <p>Developing scalable and responsive applications with modern technologies.</p>
+                    <h3>Web &amp; Mobile Development</h3>
+                    <p>Data-heavy React dashboards and offline-first native Android/iOS apps, backed by well-tested APIs.</p>
                 </div>
             </div>
         </div>
@@ -241,8 +261,6 @@
                     <p class="education-details">Brettonwood Highschool | 2021</p>
                 </div>
             </div>
-        </div>
-    </section>
         </div>
     </section>
 
@@ -315,7 +333,6 @@
                         </div>
                     </div>
                 </article>
-            </div>
             </div>
         </div>
     </section>
